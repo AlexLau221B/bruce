@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "body": [
+    ["date","weightKg","bodyFatPct","leanMassKg"],
+    ["2026-12-20",65.9,16.8,54.9]
+  ],
+  "diet": [
+    ["date","breakfast","lunch","dinner","proteinG","carbsG","fatG","kcal"],
+    ["2026-12-20",["水煮蛋 2个（只吃蛋白，去蛋黄）"],["米饭 1碗","胡萝卜炒肉","清蒸鲈鱼（油泼）","醋溜白菜"],["水煮鸡胸肉 150g","脱脂牛奶 250ml","蔓越莓小面包 200g","香蕉 1/3根"],116,178,50,1681]
+  ],
+  "workout": [
+    ["date","exercises","kcal"],
+    ["2026-12-20",["宽距无辅助俯卧撑 40个","辅助俯卧撑 15个","跪姿俯卧撑 5个","坐姿单臂弯举 左右手各 4组 × 12个","俯身哑铃臂屈伸 3组 × 12个"],180]
+  ],
+  "goals": {"age":33,"heightCm":173,"healthNotes":"Atorvastatin Calcium Tablets 20mg / day","bodyFatTargetPct":13,"weightTargetKg":70,"dailyWorkoutMinutes":45,"focus":"chest"}
+}

@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "body": [
+    ["date","weightKg","bodyFatPct","leanMassKg"],
+    ["<YYYY-MM-DD>","<number>","<number>","<number>"]
+  ],
+  "diet": [
+    ["date","breakfast","lunch","dinner","proteinG","carbsG","fatG","kcal"],
+    ["<YYYY-MM-DD>",["<food>"],["<food>"],["<food>"],"<number>","<number>","<number>","<number>"]
+  ],
+  "workout": [
+    ["date","exercises","kcal"],
+    ["<YYYY-MM-DD>",["<exercise> <sets>×<reps>","<exercise> <distance>"],"<number>"]
+  ],
+  "goals": {"age":"<number>","heightCm":"<number>","healthNotes":"<text>","bodyFatTargetPct":"<number>","weightTargetKg":"<number>","dailyWorkoutMinutes":"<number>","focus":"<focus id>"}
+}

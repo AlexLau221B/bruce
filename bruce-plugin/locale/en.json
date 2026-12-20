@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bruce",
+    "description": "A daily health dashboard with five tabs: today's plan, body charts, diet history, workout history, and goals. Chatting about meals or workouts updates the local JSON store, and the Update today’s plan button asks the model for a new plan only when the date or recent inputs changed."
+  }
+}
